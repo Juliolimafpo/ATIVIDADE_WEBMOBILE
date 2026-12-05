@@ -7,6 +7,8 @@ import Button from "../components/button";
 import { useState } from "react";
 import MedicineCard from "../components/medicineCard";
 
+
+
 export default function Home() {
   const [status, setStatus] = useState<"pending" | "taken">("pending");
   return (
@@ -48,6 +50,7 @@ export default function Home() {
         </Text>
       </View>
     </SafeAreaView>
+    
   );
 }
 
